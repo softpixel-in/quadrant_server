@@ -1,3 +1,7 @@
+## 2.7.3
+
+* The source repository moved to [github.com/softpixel-in/quadrant_server](https://github.com/softpixel-in/quadrant_server). No code changes.
+
 ## 2.7.2
 
 Nothing needs changing to upgrade: there are no API changes.
